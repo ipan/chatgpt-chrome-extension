@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChatGPT Project Recents</title>
+  </head>
+  <body>
+    <main>
+      <h1>ChatGPT Project Recents</h1>
+      <label><input id="enabled" type="checkbox" /> Hide verified Project conversations in Recents</label>
+      <section aria-label="Membership counts">
+        <p>Verified Projects: <strong id="project-count">0</strong></p>
+        <p>Verified standalone: <strong id="standalone-count">0</strong></p>
+        <p>Unknown: <strong id="unknown-count">0</strong></p>
+      </section>
+      <p id="support-status" role="status">Checking current tab…</p>
+      <p id="evidence-sources">Evidence: none</p>
+      <label><input id="diagnostics" type="checkbox" /> Diagnostic logging (no titles/content)</label>
+      <button id="rescan" type="button">Rescan current tab</button>
+    </main>
+    <script type="module" src="/src/popup/index.ts"></script>
+  </body>
+</html>

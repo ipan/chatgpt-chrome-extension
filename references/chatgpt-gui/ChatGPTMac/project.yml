@@ -1,0 +1,45 @@
+name: ChatGPTMac
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  ChatGPTMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+      - path: Views
+      - path: WebKit
+      - path: Models
+      - path: Filtering
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.ChatGPTMac
+        INFOPLIST_KEY_CFBundleDisplayName: ChatGPT
+        INFOPLIST_KEY_NSPrincipalClass: NSApplication
+        GENERATE_INFOPLIST_FILE: YES
+        ENABLE_APP_SANDBOX: YES
+        CODE_SIGN_ENTITLEMENTS: ChatGPTMac.entitlements
+        SWIFT_STRICT_CONCURRENCY: complete
+  ChatGPTMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests
+    dependencies:
+      - target: ChatGPTMac
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.ChatGPTMacTests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/ChatGPTMac.app/Contents/MacOS/ChatGPTMac"
+        BUNDLE_LOADER: "$(TEST_HOST)"

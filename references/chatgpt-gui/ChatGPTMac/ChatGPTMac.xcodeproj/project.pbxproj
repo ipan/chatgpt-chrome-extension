@@ -1,0 +1,500 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0853C75792EC02FAD6DAD545 /* MainWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = E43CBA1E5D3639A6B09AE1C7 /* MainWindow.swift */; };
+		1115C1E7838333EDFFA8EFFF /* SidebarObserver.js in Resources */ = {isa = PBXBuildFile; fileRef = 20F9E255E5C22FC7C207A715 /* SidebarObserver.js */; };
+		1B2249D52CD27E26E6167C8C /* ScriptInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE285C494BEAD310B034C9D1 /* ScriptInjector.swift */; };
+		28A89702144FE62F5E90572E /* FilteringTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6BDFB13372EA9379D4AC069 /* FilteringTests.swift */; };
+		58F62A54D3C7438420FB1C3C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E583AF2DBCB0728110F6E3D6 /* SettingsView.swift */; };
+		60CC266C0115DF00E28ADF63 /* SidebarFilter.js in Resources */ = {isa = PBXBuildFile; fileRef = E8BE2B3018D6E256162A866A /* SidebarFilter.js */; };
+		652C7C21B16CE97293224869 /* ScriptMessageHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF45D47EE805FD5F19E266C8 /* ScriptMessageHandler.swift */; };
+		6A381861AB4AA7DEB484EEFA /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52DB15EA5E5ECE19088D66CD /* AppState.swift */; };
+		8E1B10B1E4C262F6341E530A /* WebViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF4DD33E5C44D4C31C880078 /* WebViewTests.swift */; };
+		93978CBB4BBD0ED248AA7804 /* PolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A515ADD57AC32149D132F83 /* PolicyTests.swift */; };
+		9E71C8B092923E984389EE7D /* ChatGPTMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C270387E781D46F4CE3A293F /* ChatGPTMacApp.swift */; };
+		A1997586B53C2AA349FA22AF /* ConversationClassifier.js in Resources */ = {isa = PBXBuildFile; fileRef = BE64ABFF8894610085AA132E /* ConversationClassifier.js */; };
+		A4E3953E8A5460CCB7C5B915 /* NavigationDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68051288307D37DD75691B46 /* NavigationDelegate.swift */; };
+		BFC8116EA37E06F96AF95AB0 /* WebViewManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D948822DF2B43C8B6A48C93 /* WebViewManager.swift */; };
+		BFFA41F5BABE77435A58327A /* FilterSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAD6FF4D3E026F6176B9F44 /* FilterSettings.swift */; };
+		DFC6CBE58C1A60FED6F93A54 /* NavigationPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE65A04820DAC2AD829548E /* NavigationPolicy.swift */; };
+		F6D187BE966E0E9BA80D0FA9 /* ChatGPTWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C9C4182E23CAD6CB90FA58 /* ChatGPTWebView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A6BA5F66D2E5C4B370C5201F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2897B8B5F16AF72FB517347A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 59292DFBB75D909AF956CEA5;
+			remoteInfo = ChatGPTMac;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1A515ADD57AC32149D132F83 /* PolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PolicyTests.swift; sourceTree = "<group>"; };
+		20F9E255E5C22FC7C207A715 /* SidebarObserver.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = SidebarObserver.js; sourceTree = "<group>"; };
+		2D948822DF2B43C8B6A48C93 /* WebViewManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewManager.swift; sourceTree = "<group>"; };
+		2EE65A04820DAC2AD829548E /* NavigationPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationPolicy.swift; sourceTree = "<group>"; };
+		384816924DFC62608D3249E6 /* ChatGPTMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChatGPTMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CAD6FF4D3E026F6176B9F44 /* FilterSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterSettings.swift; sourceTree = "<group>"; };
+		52DB15EA5E5ECE19088D66CD /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		68051288307D37DD75691B46 /* NavigationDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationDelegate.swift; sourceTree = "<group>"; };
+		9FC5617662D4DEC28077C8D0 /* ChatGPTMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ChatGPTMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE64ABFF8894610085AA132E /* ConversationClassifier.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = ConversationClassifier.js; sourceTree = "<group>"; };
+		BF4DD33E5C44D4C31C880078 /* WebViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewTests.swift; sourceTree = "<group>"; };
+		C270387E781D46F4CE3A293F /* ChatGPTMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatGPTMacApp.swift; sourceTree = "<group>"; };
+		C6BDFB13372EA9379D4AC069 /* FilteringTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilteringTests.swift; sourceTree = "<group>"; };
+		D8C9C4182E23CAD6CB90FA58 /* ChatGPTWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatGPTWebView.swift; sourceTree = "<group>"; };
+		DF45D47EE805FD5F19E266C8 /* ScriptMessageHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptMessageHandler.swift; sourceTree = "<group>"; };
+		E43CBA1E5D3639A6B09AE1C7 /* MainWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindow.swift; sourceTree = "<group>"; };
+		E583AF2DBCB0728110F6E3D6 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E8BE2B3018D6E256162A866A /* SidebarFilter.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = SidebarFilter.js; sourceTree = "<group>"; };
+		EE285C494BEAD310B034C9D1 /* ScriptInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptInjector.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		29DA864E4B7636A4B4F66E75 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D8C9C4182E23CAD6CB90FA58 /* ChatGPTWebView.swift */,
+				E43CBA1E5D3639A6B09AE1C7 /* MainWindow.swift */,
+				E583AF2DBCB0728110F6E3D6 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		333B25996EB39EE6D0412C2A /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C6BDFB13372EA9379D4AC069 /* FilteringTests.swift */,
+				1A515ADD57AC32149D132F83 /* PolicyTests.swift */,
+				BF4DD33E5C44D4C31C880078 /* WebViewTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		71D28B90410D11A5C55053B9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				384816924DFC62608D3249E6 /* ChatGPTMac.app */,
+				9FC5617662D4DEC28077C8D0 /* ChatGPTMacTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7FE3BC57F35155DAC8349683 = {
+			isa = PBXGroup;
+			children = (
+				828206145C14152C62474546 /* App */,
+				AE60C4095C04FF3D2A42DA88 /* Filtering */,
+				DC69C07DCA211610F072916F /* Models */,
+				333B25996EB39EE6D0412C2A /* Tests */,
+				29DA864E4B7636A4B4F66E75 /* Views */,
+				F7E703283D06C550CD1E0C40 /* WebKit */,
+				71D28B90410D11A5C55053B9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		828206145C14152C62474546 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				52DB15EA5E5ECE19088D66CD /* AppState.swift */,
+				C270387E781D46F4CE3A293F /* ChatGPTMacApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AE60C4095C04FF3D2A42DA88 /* Filtering */ = {
+			isa = PBXGroup;
+			children = (
+				BE64ABFF8894610085AA132E /* ConversationClassifier.js */,
+				E8BE2B3018D6E256162A866A /* SidebarFilter.js */,
+				20F9E255E5C22FC7C207A715 /* SidebarObserver.js */,
+			);
+			path = Filtering;
+			sourceTree = "<group>";
+		};
+		DC69C07DCA211610F072916F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4CAD6FF4D3E026F6176B9F44 /* FilterSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F7E703283D06C550CD1E0C40 /* WebKit */ = {
+			isa = PBXGroup;
+			children = (
+				68051288307D37DD75691B46 /* NavigationDelegate.swift */,
+				2EE65A04820DAC2AD829548E /* NavigationPolicy.swift */,
+				EE285C494BEAD310B034C9D1 /* ScriptInjector.swift */,
+				DF45D47EE805FD5F19E266C8 /* ScriptMessageHandler.swift */,
+				2D948822DF2B43C8B6A48C93 /* WebViewManager.swift */,
+			);
+			path = WebKit;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		59292DFBB75D909AF956CEA5 /* ChatGPTMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4300CC13CAA6011B4C93559 /* Build configuration list for PBXNativeTarget "ChatGPTMac" */;
+			buildPhases = (
+				372E9938DB7E89A5E8BF6257 /* Sources */,
+				F996E66175351F57BC560C75 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChatGPTMac;
+			packageProductDependencies = (
+			);
+			productName = ChatGPTMac;
+			productReference = 384816924DFC62608D3249E6 /* ChatGPTMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7786D9F04E28B2E8601C5932 /* ChatGPTMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A256C1638C481D608B13B770 /* Build configuration list for PBXNativeTarget "ChatGPTMacTests" */;
+			buildPhases = (
+				60B9EC69F6CEBC3057240724 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7DD3D65806D1A9063D130356 /* PBXTargetDependency */,
+			);
+			name = ChatGPTMacTests;
+			packageProductDependencies = (
+			);
+			productName = ChatGPTMacTests;
+			productReference = 9FC5617662D4DEC28077C8D0 /* ChatGPTMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2897B8B5F16AF72FB517347A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					59292DFBB75D909AF956CEA5 = {
+						ProvisioningStyle = Automatic;
+					};
+					7786D9F04E28B2E8601C5932 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 071FD520741294D759A13EA4 /* Build configuration list for PBXProject "ChatGPTMac" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7FE3BC57F35155DAC8349683;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 71D28B90410D11A5C55053B9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				59292DFBB75D909AF956CEA5 /* ChatGPTMac */,
+				7786D9F04E28B2E8601C5932 /* ChatGPTMacTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F996E66175351F57BC560C75 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1997586B53C2AA349FA22AF /* ConversationClassifier.js in Resources */,
+				60CC266C0115DF00E28ADF63 /* SidebarFilter.js in Resources */,
+				1115C1E7838333EDFFA8EFFF /* SidebarObserver.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		372E9938DB7E89A5E8BF6257 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A381861AB4AA7DEB484EEFA /* AppState.swift in Sources */,
+				9E71C8B092923E984389EE7D /* ChatGPTMacApp.swift in Sources */,
+				F6D187BE966E0E9BA80D0FA9 /* ChatGPTWebView.swift in Sources */,
+				BFFA41F5BABE77435A58327A /* FilterSettings.swift in Sources */,
+				0853C75792EC02FAD6DAD545 /* MainWindow.swift in Sources */,
+				A4E3953E8A5460CCB7C5B915 /* NavigationDelegate.swift in Sources */,
+				DFC6CBE58C1A60FED6F93A54 /* NavigationPolicy.swift in Sources */,
+				1B2249D52CD27E26E6167C8C /* ScriptInjector.swift in Sources */,
+				652C7C21B16CE97293224869 /* ScriptMessageHandler.swift in Sources */,
+				58F62A54D3C7438420FB1C3C /* SettingsView.swift in Sources */,
+				BFC8116EA37E06F96AF95AB0 /* WebViewManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60B9EC69F6CEBC3057240724 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28A89702144FE62F5E90572E /* FilteringTests.swift in Sources */,
+				93978CBB4BBD0ED248AA7804 /* PolicyTests.swift in Sources */,
+				8E1B10B1E4C262F6341E530A /* WebViewTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7DD3D65806D1A9063D130356 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 59292DFBB75D909AF956CEA5 /* ChatGPTMac */;
+			targetProxy = A6BA5F66D2E5C4B370C5201F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0C6F808F73B90FE9985103D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		12C529D77DD1913F11BE796B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChatGPTMacTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChatGPTMac.app/Contents/MacOS/ChatGPTMac";
+			};
+			name = Debug;
+		};
+		89E2D77BD4AD742DD81FDB1F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ChatGPTMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ChatGPT;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChatGPTMac;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Release;
+		};
+		A912AB954159A82C73FE6281 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		C78344D1A9D3B3B52B4DC323 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChatGPTMacTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ChatGPTMac.app/Contents/MacOS/ChatGPTMac";
+			};
+			name = Release;
+		};
+		FBD91981849CDD2169184DD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ChatGPTMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ChatGPT;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.ChatGPTMac;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		071FD520741294D759A13EA4 /* Build configuration list for PBXProject "ChatGPTMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C6F808F73B90FE9985103D1 /* Debug */,
+				A912AB954159A82C73FE6281 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A256C1638C481D608B13B770 /* Build configuration list for PBXNativeTarget "ChatGPTMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				12C529D77DD1913F11BE796B /* Debug */,
+				C78344D1A9D3B3B52B4DC323 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D4300CC13CAA6011B4C93559 /* Build configuration list for PBXNativeTarget "ChatGPTMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FBD91981849CDD2169184DD3 /* Debug */,
+				89E2D77BD4AD742DD81FDB1F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2897B8B5F16AF72FB517347A /* Project object */;
+}

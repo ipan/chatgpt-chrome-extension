@@ -36,8 +36,10 @@
 - Create `references/poc/MACOS_MIGRATION.md` from `chatgpt-project-recents/MACOS_MIGRATION.md`.
 - Create `references/chatgpt-gui/ChatGPTMac/` from `chatgpt-gui/ChatGPTMac/`.
 - Create `references/chatgpt-gui/plan-prompt.md` from `chatgpt-gui/plan-prompt.md`.
+- Update `references/chatgpt-gui/ChatGPTMac/README.md` build instructions to run from the archived reference root.
 
 - [ ] Copy these named references without copying either source repository's `.git/` directory or generated build state.
+- [ ] Update the copied macOS README's working-directory guidance so its Xcode commands resolve under `references/chatgpt-gui/`.
 - [ ] Verify that both source directories are unchanged and that the new reference paths exist.
 
 ### Task 3: Establish official extension project identity and clean install guidance
